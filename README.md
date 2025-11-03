@@ -54,7 +54,6 @@ Language of instruction and materials: **Persian (Farsi)**.
 ---
 
 ## 📌 Notes
-- Homework reports and exam solutions were **redacted to remove student ID** before publishing.  
 - This repository is for **educational and portfolio purposes only**.  
 
 ---
